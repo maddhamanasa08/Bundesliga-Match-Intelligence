@@ -1,0 +1,2 @@
+best_k_factor,best_home_advantage,train_matches,test_matches,train_accuracy,train_brier_score,test_accuracy,test_brier_score
+40,25,5508,4284,0.47403776325344954,0.6199898068580123,0.48295985060690944,0.615741400441115

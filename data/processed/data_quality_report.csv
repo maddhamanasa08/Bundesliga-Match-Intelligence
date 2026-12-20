@@ -1,0 +1,19 @@
+check_name,status,details
+Total matches,PASS,Found 9792 matches; expected 9792
+Duplicate match IDs,PASS,Found 0 duplicate match IDs
+Missing home teams,PASS,Found 0 missing home team IDs
+Missing away teams,PASS,Found 0 missing away team IDs
+Home team differs from away team,PASS,Found 0 invalid matches
+Non-negative full-time scores,PASS,Found 0 matches with negative scores
+Missing kickoff dates,PASS,Found 0 missing kickoff dates
+Valid match team references,PASS,Found 0 matches with unknown team IDs
+Valid goal match references,PASS,Found 0 goals without a valid match
+Total goals,PASS,Found 27982 goals; expected 27982
+Elo rating range,PASS,Found 0 invalid Elo ratings
+Simulation count,PASS,Found 18 teams; invalid simulation rows: 0
+Title probabilities sum to one,PASS,Title probability sum: 1.0000
+Simulation probabilities between zero and one,PASS,Found 0 invalid probability rows
+306 matches per league-season,PASS,Found 32 league-seasons; invalid groups: 0
+34 matches per team per season,PASS,Found 576 team-season records; invalid records: 0
+Matchdays cover 1 to 34,PASS,Invalid league-season matchday groups: 0
+All matches are finished,PASS,Finished matches: 9792; total matches: 9792
